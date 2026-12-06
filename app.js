@@ -423,6 +423,7 @@ function appendLakeDetails(container, details) {
     }
     if (block.lead || block.text || block.runs?.length) {
       const paragraph = document.createElement("p");
+      if (block.muted) paragraph.classList.add("chapter-muted");
 
       if (block.bold) paragraph.classList.add("chapter-bold");
 
@@ -498,6 +499,9 @@ function appendLakeDetails(container, details) {
     if (block.shoreline) appendShoreline(section, block.shoreline);
     if (block.lakeShape) appendLakeShape(section, block.lakeShape);
     if (block.waterUse) appendWaterUse(section, block.waterUse);
+    if (block.wetlandTimeline) {
+      appendWetlandTimeline(section, block.wetlandTimeline);
+    }
     container.append(section);
   }
 
@@ -542,7 +546,14 @@ function appendLakeDetails(container, details) {
 
   const links = document.createElement("ul");
   links.className = "chapter-links";
-  for (const { label, url, icon, prefix, suffix } of details.links || []) {
+  for (const {
+    label,
+    url,
+    icon,
+    prefix,
+    suffix,
+    prefixTitle,
+  } of details.links || []) {
     const address = url?.trim() || "";
     if (!label?.trim() || !/^(https?:\/\/|mailto:)/i.test(address)) continue;
 
@@ -565,12 +576,99 @@ function appendLakeDetails(container, details) {
     }
 
     link.append(label);
+    if (prefixTitle) {
+      item.classList.add("chapter-link-with-title");
+
+      const title = document.createElement("strong");
+      title.className = "chapter-bold";
+      title.textContent = prefixTitle;
+      item.append(title, " ");
+    }
     if (prefix) item.append(`${prefix} `);
     item.append(link);
     if (suffix) item.append(` ${suffix}`);
     links.append(item);
   }
   if (links.childElementCount) container.append(links);
+}
+
+function appendWetlandTimeline(section, timeline) {
+  section.classList.add("wetland-timeline");
+
+  function addText(parent, tag, className, text) {
+    const element = document.createElement(tag);
+    element.className = className;
+    element.textContent = text;
+    parent.append(element);
+    return element;
+  }
+
+  addText(section, "h3", "wetland-heading", timeline.scaleTitle);
+  addText(section, "p", "wetland-value", timeline.value);
+  addText(section, "p", "wetland-caption", timeline.caption);
+  addText(section, "p", "wetland-note", timeline.note);
+  addText(section, "p", "wetland-source", timeline.source);
+
+  addText(
+    section,
+    "h3",
+    "wetland-heading wetland-events-title",
+    timeline.timelineTitle,
+  );
+  addText(section, "p", "wetland-period", timeline.period);
+
+  const list = document.createElement("ol");
+  list.className = "wetland-events";
+  section.append(list);
+
+  for (const event of timeline.events) {
+    const item = document.createElement("li");
+    item.className = "wetland-event";
+    list.append(item);
+
+    addText(item, "p", "wetland-date", event.date);
+    addText(item, "h4", "wetland-event-title", event.title);
+
+    if (event.text) {
+      addText(item, "p", "wetland-event-text", event.text);
+    }
+
+    if (event.plan) {
+      addText(item, "h5", "wetland-subtitle", event.plan.title);
+
+      const grid = document.createElement("div");
+      grid.className = "wetland-plan";
+      item.append(grid);
+
+      for (const diagram of event.plan.items) {
+        const figure = document.createElement("figure");
+        figure.className = "wetland-diagram";
+        grid.append(figure);
+
+        const caption = document.createElement("figcaption");
+        caption.className = "wetland-diagram-caption";
+        addText(caption, "strong", "wetland-diagram-label", diagram.label);
+        addText(
+          caption,
+          "span",
+          "wetland-diagram-description",
+          diagram.caption,
+        );
+
+        const image = document.createElement("img");
+        image.src = `assets/${encodeURIComponent(diagram.file)}`;
+        image.alt = "";
+        figure.append(image, caption);
+      }
+    }
+
+    if (event.court) {
+      addText(item, "h5", "wetland-subtitle", event.court.title);
+      addText(item, "p", "wetland-court-text", event.court.text);
+    }
+  }
+
+  addText(section, "p", "wetland-footnote", timeline.footnote);
 }
 function appendSurfaceComparison(parent, data) {
   const graphic = graphicText(parent, "div", "surface-comparison", "");

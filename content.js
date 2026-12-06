@@ -125,6 +125,25 @@ const locales = {
               {
                 text: "Protecting Alakol is not only the work of scientists and conservationists. People who care about its future can also help by supporting conservation efforts, learning about local initiatives, or volunteering their time and skills.",
               },
+              { heading: "WANT TO GET INVOLVED?" },
+              {
+                links: [
+                  {
+                    icon: "web",
+                    prefix:
+                      "Contact the Alakol State Nature Reserve to ask about conservation, research, and environmental education opportunities.",
+                    label: "https://alakol-gpz.kz/ru/",
+                    url: "https://alakol-gpz.kz/ru/",
+                  },
+                  {
+                    icon: "web",
+                    prefix:
+                      "Explore QazVolunteer to find environmental initiatives and volunteering opportunities in Kazakhstan.",
+                    label: "https://qazvolunteer.kz/ru/organizations",
+                    url: " https://qazvolunteer.kz/ru/organizations",
+                  },
+                ],
+              },
             ],
           },
         },
@@ -489,6 +508,7 @@ const locales = {
               },
               {
                 text: "And quantity is only part of the story.",
+                bold: true,
               },
               {
                 text: "As the Ili and other rivers travel through populated and industrial areas, they can also carry pollutants. A 2025 scientific study on the transboundary Ili has examined persistent chemicals, including polychlorinated biphenyls (PCBs), and how their concentrations and distribution change along the river.These substances are particularly concerning because they can persist in the environment and accumulate in living organisms.",
@@ -577,7 +597,7 @@ const locales = {
                 text: "A lake’s balance can be shaped by decisions made far upstream, sometimes years before their consequences become visible. By the time changes reach the shoreline, preventing them may be much harder than understanding them early.",
               },
               {
-                text: "A lake’s balance can be shaped by decisions made far upstream, sometimes years before their consequences become visible. By the time changes reach the shoreline, preventing them may be much harder than understanding them early.",
+                text: "Protecting Balkhash starts with paying attention: learning how its rivers work, following changes in its ecosystems and asking questions about how water is used. Because the more we understand a place, the better equipped we are to protect it.",
               },
               { heading: "WANT TO BE INVOLVED?" },
               {
@@ -662,6 +682,9 @@ const locales = {
         tagline: "“Where the Steppe Changes Character”",
         sections: {
           story: {
+            hero: {
+              file: "burabay.png",
+            },
             type: "Type: losed (endorheic/drainless-type basin) lake with minor surface inflows (Sary Bulak river, Imanaevskii stream) and an outflow (Kurkureuk river).",
             blocks: [
               {
@@ -844,7 +867,7 @@ const locales = {
             blocks: [
               {
                 heading: "What is this place?",
-                text: "The Caspian Sea is so vast that its opposite shore can disappear from view, making it feel almost like an ocean. Yet it has no connection to the world’s oceans. Despite its enormous size — larger than Germany — it is completely enclosed by land and shared by five countries.",
+                text: "The Caspian Sea is so vast that its opposite shore can disappear from view, making it feel almost like an ocean. Yet it has no connection to the world’s oceans. Despite its enormous size, it is completely enclosed by land and shared by five countries.",
               },
               {
                 text: "But the Caspian is not the same everywhere. In the north, shallow waters spread into bays, reed beds and wetlands, while farther south the sea becomes much deeper. Its waters are fed by rivers flowing from distant lands, including the Volga, the largest river in Europe. All of this makes the Caspian a remarkable ecosystem, shaped by both its vast size and the many landscapes connected to it.",
@@ -911,6 +934,11 @@ const locales = {
                 bold: true,
               },
               {
+                photo: {
+                  file: "caspian.png",
+                },
+              },
+              {
                 text: "The Caspian Sea connects five countries. But protecting it takes more than individual efforts. Here’s how they are trying to work together — and what still needs to be done.",
               },
               {
@@ -918,7 +946,7 @@ const locales = {
                 bold: true,
               },
               {
-                text: "Water, rivers, wildlife and pollution move across national boundaries. This means that decisions made in one country can affect the entire sea.That’s why its future depends partly on whether all five countries can work together:",
+                text: "Water, rivers, wildlife and pollution move across national boundaries. This means that decisions made in one country can affect the entire sea. That’s why its future depends partly on whether all five countries can work together:",
               },
               {
                 text: `• Azerbaijan
@@ -1056,7 +1084,7 @@ const locales = {
                   },
                   {
                     text: "Become a volunteer",
-                    url: "https://caspiansealrrc.com/volunteer/",
+                    url: "https://www.ideacampaign.org/en/volunteer",
                   },
 
                   { text: ".\n• " },
@@ -1084,24 +1112,310 @@ const locales = {
           },
         },
       },
-      // taldykol: {
-      //   layout: "photo-story",
-      //   title: "The Caspian Sea",
-      //   tagline: "“An Inland Sea with Its Own World”",
-      //   sections: {
-      //     story: {
-      //       blocks: [
-      //         {
-      //           heading: "What is this place?",
-      //           text: `Сюда вставь новый текст из макета.`,
-      //         },
-      //       ],
-      //     },
-      //     change: { blocks: [] },
-      //     response: { blocks: [] },
-      //     next: { blocks: [] },
-      //   },
-      // },
+      taldykol: {
+        layout: "photo-story",
+        title: "Maly Taldykol",
+        tagline: "“Nature Has an Address Here, Too”",
+        sections: {
+          story: {
+            hero: { file: "taldykol.png", alt: "Lake Taldykol" },
+            type: "Type: Shallow natural wetland and lake system",
+            blocks: [
+              {
+                heading: "What is this place?",
+                text: "In Astana, cranes and construction sites have become familiar features of a rapidly growing city. But between residential districts and new developments, the shallow waters and marshy ground of Small Taldykol still offer a very different view. Birds gather on the water, move between patches of reeds, and feed in the wetlands. From the surrounding streets, it can be easy to overlook how much life this landscape holds.",
+              },
+              {
+                heading: "What does it matter?",
+                text: "Wetlands do more than provide habitat for wildlife. It can excess rainwater, help cool their surroundings, and give people access to open natural spaces without leaving the city. In a place like Astana, where the climate is dry and summers can be hot, these functions make urban wetlands more than empty land between construction sites. They are part of the city’s natural infrastructure.",
+              },
+            ],
+          },
+          change: {
+            blocks: [
+              {
+                heading: "Status",
+                text: "Urban development and restoration efforts underway; the ecological condition and legal protection of individual wetland sections vary.",
+              },
+              {
+                heading: "Current Phase",
+                text: "Eco-park construction and related site works are ongoing; ecological recovery remains to be assessed",
+              },
+              {
+                text: "In 2022, journalists documented water being pumped out of section No. 4 of Small Taldykol. Nearby, swans were raising their young, and a Dalmatian pelican — a species listed in Kazakhstan’s Red Book — was also present. Researchers studying the area’s biodiversity had identified this section as one of the deeper and cleaner parts of the wetland.",
+              },
+              {
+                photo: {
+                  file: "taldykol-pelican.png",
+                  alt: "Taldykol Pelican",
+                },
+              },
+              {
+                text: "The work was taking place in a landscape that was already changing. ",
+                bold: true,
+              },
+              {
+                text: "As Astana expanded, construction, landfilling and drainage gradually altered the Small Taldykol lake system. Areas that once held water were being transformed, and different sections began to follow different paths.",
+              },
+              {
+                wetlandTimeline: {
+                  scaleTitle: "The scale of change",
+                  value: "−54%",
+                  caption: "Small Taldykol wetland area · 1992–2022",
+                  note: "Important: This figure describes the wetland as a whole, rather than any individual section, and gives an idea of the scale of the changes taking place across the landscape.",
+                  source: "Source: Nazarbayev University study, 2024.",
+                  timelineTitle: "Key events and changes",
+                  period: "2020–2026",
+                  events: [
+                    {
+                      date: "2020",
+                      title: "Pumping & filling",
+                      text: "Water pumping and land filling began in parts of the wetlands.",
+                    },
+                    {
+                      date: "Nov 2021 · Section No. 4",
+                      title: "Filling intensifies",
+                      text: "Land filling intensified at this section",
+                    },
+                    {
+                      date: "2022 · Section No. 4",
+                      title: "Pumping documented",
+                      text: "Journalists documented water pumping while birds were still present nearby",
+                    },
+                    {
+                      date: "Summer 2025 · Section No. 8",
+                      title: "Reported without water",
+                      text: "According to the strategic environmental assessment team",
+                    },
+                    {
+                      date: "February 2026",
+                      title: "Public debate & court proceedings",
+                      plan: {
+                        title: "Draft city plan",
+                        items: [
+                          {
+                            label: "No. 6",
+                            file: "taldykol-section-6.png",
+                            caption: "Not shown as water bodies",
+                          },
+                          {
+                            label: "No. 8",
+                            file: "taldykol-section-8.png",
+                            caption: "Not shown as water bodies",
+                          },
+                          {
+                            label: "No. 9",
+                            file: "taldykol-section-9.png",
+                            caption: "Shown as reduced lake",
+                          },
+                        ],
+                      },
+                      court: {
+                        title: "Court proceedings",
+                        text: "An activist described filling and partial reflooding of section No. 8",
+                      },
+                    },
+                  ],
+                  footnote:
+                    "Schematic illustrations – Not geographic maps. Shapes and filled areas are illustrative, not quantitative.",
+                },
+              },
+              { text: "What disappears when a wetland changes?", bold: true },
+              {
+                text: "A wetland is not simply an area covered by water. Its shallow edges, reed beds and muddy shores create different habitats that birds use for feeding, resting and nesting. Some species depend on these areas at particular stages of their lives, including during migration and breeding.",
+              },
+              {
+                text: "When water is drained and land is filled, these habitats can disappear along with the open water. Birds that once used one part of the wetland may have fewer suitable places to feed or rest.",
+              },
+              {
+                text: "The Dalmatian pelican observed near section No. 4 in 2022 is one example of the wildlife associated with Taldykol. Its presence, alongside swans raising their young, shows that birds were still using the area while changes to the wetland were taking place.",
+              },
+              {
+                photo: {
+                  file: "taldykol-truck.png",
+                  alt: "Taldykol Pollution",
+                },
+              },
+              { text: "A landscape that did not stand still.", bold: true },
+              {
+                text: "The situation at section No. 8 shows that the changes were not always straightforward. ",
+              },
+              {
+                text: "During court proceedings in February 2026, an activist representing the environmental campaign described how the area had been filled, then partially flooded again when water appeared above the soil. According to the activist, filling reportedly resumed afterwards. And all this happened at a time when the future and “value” of wetlands was still being debated.",
+              },
+              {
+                text: "Changing a landscape is not the same as understanding it.",
+                bold: true,
+              },
+              {
+                text: "Water levels, soil conditions and the habitats they support are connected in ways that may not be immediately visible. Once these conditions are altered, returning an area to its previous state can be far more complicated than changing it in the first place.",
+              },
+              { photo: { file: "taldykol-water.png", alt: "Taldykol Water" } },
+              { text: "What does a wetland do beyond its shores?", bold: true },
+              {
+                text: "Wetlands are part of the natural water cycle. Their soils and vegetation can hold water, slow its movement and influence how it enters the ground or returns to the atmosphere. Depending on the local conditions, they can also help reduce flooding by temporarily storing excess water.",
+              },
+              {
+                text: "These processes matter in urban areas. When rainwater and snowmelt have fewer natural places to collect and soak into the ground, more water may need to be managed through drainage systems and other infrastructure.",
+              },
+              {
+                text: "However, the exact role of the Taldykol lake system in the city’s water cycle is not yet fully understood. A 2024 study of the area by researchers from Nazarbayev University highlighted the need for further investigation into how surface water and groundwater interact there. ",
+              },
+              {
+                text: "In 2021, hydrogeologist Vyacheslav Petukhov told Informburo that the lakes and underground water beneath Astana’s left bank are connected. He warned that filling the lakes could contribute to rising groundwater levels, potentially affecting underground infrastructure.",
+              },
+              {
+                text: "Why does this matter? Groundwater levels can affect soil moisture and the stability and operation of underground structures. Changes may therefore create additional challenges for buildings, roads and underground engineering systems.",
+              },
+              {
+                text: "Still, the precise effects of filling Taldykol have not been established. ",
+                bold: true,
+              },
+              {
+                text: "The hydrogeologist’s warning and the need for further hydrological research point to a question that remains important: how much do we understand about the natural water system beneath the city, and what happens when we begin to change it?",
+              },
+            ],
+          },
+          response: {
+            blocks: [
+              {
+                runs: [
+                  {
+                    text: "Protecting a wetland takes more than drawing boundaries.",
+                    italic: true,
+                  },
+                ],
+              },
+              {
+                text: "For years, environmental activists, local residents and researchers have called for the preservation of Small Taldykol, while plans for urban development have continued to shape the area.",
+              },
+              {
+                text: "The SOS Taldykol movement has organised public campaigns, petitions and meetings with city authorities. Its position has been clear: the lakes should remain part of the city’s natural landscape rather than be replaced by construction.",
+              },
+              {
+                text: "Yet bringing attention to the issue did not always lead to clear answers.",
+                bold: true,
+              },
+              {
+                text: "In 2026, the environmental group SOS Taldykol brought a case against Astana’s authorities, asking the court to require water-protection zones and protective strips around sections No. 5, 6, 8 and 9. These are protected areas around water bodies where certain activities and types of construction are restricted.",
+              },
+              {
+                text: "City representatives argued that protection measures for sections No. 5 and No. 9 should wait until the approval of the new master plan. They also stated that sections No. 6 and No. 8 no longer had their own water bodies.",
+              },
+              { text: "Was there still water?", bold: true },
+              {
+                text: "The question became particularly relevant in March 2026. ",
+              },
+              {
+                text: "An environmentalist asked the court to visit section No. 6 and see it for themselves, arguing that water had reappeared there after the snow began to melt. The court rejected the request. Later that month, the court rejected SOS Taldykol’s request for water-protection zones and protective strips around all four sections.",
+              },
+              { photo: { file: "taldykol-lake.png", alt: "Lake and City" } },
+              {
+                text: "What has been protected — and what remains unresolved?",
+                bold: true,
+              },
+              {
+                text: "There have since been some developments. Astana’s updated master plan, approved in August 2026, includes plans to preserve sections No. 5, 7 and 9. But what does preservation mean in practice?",
+              },
+              { text: "Formal protection for two sections.", bold: true },
+              {
+                text: "According to the city’s environmental department, water-protection zones with a minimum width of 300 metres and protective strips of at least 35 metres have been established for sections No. 5 and No. 7. These boundaries limit certain activities and construction near the water. But, protecting an area on paper and restoring its natural processes are not the same thing.",
+              },
+              {
+                text: "Section No. 9: protection still incomplete.",
+                bold: true,
+              },
+              {
+                text: "In August 2026, the city’s new master plan included section No. 9 among the areas to be preserved. However, in November 2026, the city was still proposing to officially establish water-protection boundaries around it. This means that although the plan recognised the area as worth preserving, some of the legal protections were not yet in place.",
+              },
+              { text: "Can an eco-park protect the wetland?", bold: true },
+              { photo: { file: "taldykol-eco-park.png" }, alt: "Eco Park" },
+              {
+                text: "While legal protection was being discussed, another idea was also taking shape: turning part of Small Taldykol into an eco-park. The project has been discussed for years, with construction deadlines repeatedly postponed. ",
+              },
+              {
+                text: "In May 2026, the city announced plans to complete the park at section No. 5 by 2027. They include recreational areas and improvements to the lake and its infrastructure. This could make the area more accessible to residents. But there is a question that deserves just as much attention as the park’s design: how will the development affect the wetland itself?",
+              },
+              {
+                text: "Wetlands are more than open spaces beside water. ",
+                bold: true,
+              },
+              {
+                text: "Their value comes from the habitats they provide and the natural processes they support. This is why the way recreational areas are designed matters.",
+              },
+              {
+                text: "Paths and recreational areas placed too close to the shoreline can disturb birds in areas where they feed and rest. Frequent walking along natural shorelines can damage plants and compact the soil.",
+              },
+              { text: "What should an eco-park account for?", bold: true },
+              {
+                text: "A park designed around the wetland would need to consider more than just how people can access and enjoy the area.",
+              },
+              {
+                text: "It would also need:\n• Undisturbed areas where birds can feed and rest.\n• Natural vegetation along the shoreline.\n• Enough space between visitor areas and sensitive wildlife habitats.",
+              },
+              { text: "Monitoring the wetland.", bold: true },
+              {
+                text: "Monitoring of water quality and bottom sediments was suspended during construction and was expected to resume after the work was completed. Without regular measurements, it will be difficult to understand how construction has affected the wetland and whether its environmental condition is improving.",
+              },
+            ],
+          },
+          next: {
+            blocks: [
+              {
+                text: "The story of Small Taldykol is no longer only about whether the lakes will remain on the map. It is also about what their preservation will mean in practice.",
+              },
+              {
+                text: "Legal boundaries can help prevent development from encroaching on wetlands. A public park can give residents a reason to value and visit these places. But neither measure, on its own, guarantees that the wetland’s natural processes, habitats and wildlife will remain healthy.",
+              },
+              {
+                text: "The real measure of the eco-park will not be how attractive its paths and landscaped shores look, but whether the wetland remains a place where nature can continue to function — even within a growing city.",
+              },
+              {
+                text: "A city does not have to choose between development and nature. Protecting places like Small Taldykol can be part of what makes that city a more comfortable and sustainable place to live.",
+              },
+              {
+                heading: "WANT TO GET INVOLVED?",
+                text: "Protecting urban nature also depends on people who are willing to take part. If you would like to contribute to environmental initiatives in Kazakhstan, here are some organisations and projects you can explore:",
+                links: [
+                  {
+                    icon: "web",
+                    prefixTitle: "SOS Taldykol",
+                    prefix:
+                      "– A local environmental organisation working to protect the remaining Taldykol lakes. Contact the organisation to ask about current volunteer opportunities.",
+                    label: "Instagram",
+                    url: "https://www.instagram.com/sos.taldykol/",
+                  },
+                  {
+                    icon: "web",
+                    prefixTitle: "Astana Jastary – Environmental Volunteering.",
+                    prefix:
+                      "Offers opportunities to participate in environmental and other volunteer activities across Astana.",
+                    label: "Visit the official website.",
+                    url: "https://astanajastary.kz/page/volonterstvo",
+                  },
+                  {
+                    icon: "web",
+                    prefixTitle: "Taza Qazaqstan – Small Taldykol Cleanup.",
+                    prefix:
+                      "An example of a previous cleanup initiative at Small Taldykol. Follow the platform for future environmental events.",
+                    label: "Read the official announcement.",
+                    url: "https://www.gov.kz/memleket/entities/astana/press/news/details/1054813?lang=ru",
+                  },
+                ],
+              },
+              {
+                muted: true,
+                runs: [
+                  {
+                    text: "Volunteer opportunities specifically related to Small Taldykol may depend on individual events. Please contact the organisations or follow their official channels for announcements and participation requirements.",
+                    italic: true,
+                  },
+                ],
+              },
+            ],
+          },
+        },
+      },
       tengiz: {
         // TENGIZ
         layout: "photo-story",
@@ -1398,6 +1712,25 @@ const locales = {
               {
                 text: "Беречь Алаколь могут не только учёные и природоохранные специалисты. Всем, кому небезразлично его будущее, под силу поддержать природоохранную работу, узнать о местных инициативах или стать волонтёром.",
               },
+              { heading: "ХОТИТЕ ПРИНЯТЬ УЧАСТИЕ?" },
+              {
+                links: [
+                  {
+                    icon: "web",
+                    prefix:
+                      "Свяжитесь с Алакольским государственным природным заповедником, чтобы узнать, как можно участвовать в природоохранной, научной и просветительской работе.",
+                    label: "https://alakol-gpz.kz/ru/",
+                    url: "https://alakol-gpz.kz/ru/",
+                  },
+                  {
+                    icon: "web",
+                    prefix:
+                      "На платформе QazVolunteer можно найти экологические инициативы в Казахстане и узнать, где можно стать волонтёром.",
+                    label: "https://qazvolunteer.kz/ru/organizations",
+                    url: "https://qazvolunteer.kz/ru/organizations",
+                  },
+                ],
+              },
             ],
           },
         },
@@ -1648,7 +1981,7 @@ const locales = {
       balkhash: {
         layout: "photo-story",
         title: "Балхаш",
-        tagline: "«Одно озеро — два характера»",
+        tagline: "«Одно озеро — две сущности»",
         sections: {
           story: {
             type: "Тип: крупное бессточное озеро",
@@ -1776,6 +2109,7 @@ const locales = {
               },
               {
                 text: "Нагрузку на Балхаш создают и повседневные действия людей.",
+                bold: true,
               },
               {
                 text: "Каждое лето люди приезжают купаться и отдыхать на берегу. Такой отдых тоже оставляет след. Во время уборки в 2024 году водолазы департамента по чрезвычайным ситуациям области Жетісу подняли со дна озера вдоль десятикилометрового участка берега более 360 кг бытовых отходов, включая пластик, пакеты и стеклянные бутылки.",
@@ -1840,7 +2174,7 @@ const locales = {
                 text: "На равновесие озера могут влиять решения, принятые далеко вверх по течению, порой за годы до того, как их последствия станут видны. Когда изменения достигают берегов, предотвратить их куда труднее, чем заранее разобраться в их причинах.",
               },
               {
-                text: "На равновесие озера могут влиять решения, принятые далеко вверх по течению, порой за годы до того, как их последствия станут видны. Когда изменения достигают берегов, предотвратить их куда труднее, чем заранее разобраться в их причинах.",
+                text: "Забота о Балхаше начинается с внимания: важно понимать, как живут питающие его реки, следить за изменениями в его экосистемах и задаваться вопросом, как используется вода. Чем лучше мы понимаем Балхаш, тем больше можем сделать для его сохранения.",
               },
               { heading: "ХОТИТЕ ПРИНЯТЬ УЧАСТИЕ?" },
               {
@@ -2104,7 +2438,7 @@ const locales = {
             blocks: [
               {
                 heading: "Что это за место?",
-                text: "Каспийское море так велико, что противоположный берег скрывается за горизонтом, и кажется, будто перед вами океан. Однако Каспий не связан с Мировым океаном. Он больше Германии, со всех сторон окружён сушей, а на его берегах расположены пять стран.",
+                text: "Каспийское море так велико, что противоположный берег скрывается за горизонтом, и кажется, будто перед вами океан. Однако Каспий не связан с Мировым океаном. Он со всех сторон окружён сушей, а на его берегах расположены пять стран.",
               },
               {
                 text: "В разных частях Каспий выглядит по-разному. На севере мелководья переходят в заливы, камышовые заросли и водно-болотные угодья, а к югу море становится гораздо глубже. Его питают реки, которые текут издалека, в том числе Волга — крупнейшая река Европы. Масштаб Каспия и разнообразие связанных с ним ландшафтов сформировали его необычную экосистему.",
@@ -2312,7 +2646,337 @@ const locales = {
           },
         },
       },
-      taldykol: { text: "", photos: [], links: [] },
+      taldykol: {
+        layout: "photo-story",
+        title: "Малый Талдыколь",
+        tagline: "«У природы здесь тоже есть адрес»",
+        sections: {
+          story: {
+            hero: { file: "taldykol.png", alt: "Озеро Малый Талдыколь" },
+            type: "Тип: природная система мелководных озёр и водно-болотных угодий",
+            blocks: [
+              {
+                heading: "Что это за место?",
+                text: "Строительные краны и стройплощадки стали привычной частью быстро растущей Астаны. Но среди жилых кварталов и новостроек Малый Талдыколь выглядит совсем иначе. На мелководье собираются птицы, пробираются между зарослями камыша и ищут корм. С соседних улиц легко пройти мимо и не заметить, сколько жизни здесь скрыто.",
+              },
+              {
+                heading: "Почему это важно?",
+                text: "Водно-болотные угодья дают убежище диким животным, удерживают избыток дождевой воды и помогают охлаждать прилегающие территории. Для горожан это ещё и возможность побыть на природе, не выезжая из города. В Астане с её сухим климатом и жаркими летними днями такие места выполняют важную роль. Они входят в природную инфраструктуру города.",
+              },
+            ],
+          },
+          change: {
+            blocks: [
+              {
+                heading: "Статус",
+                text: "Продолжаются городская застройка и работы по восстановлению. Экологическое состояние и степень правовой защиты различаются от участка к участку.",
+              },
+              {
+                heading: "Текущая ситуация",
+                text: "Продолжаются строительство экопарка и сопутствующие работы. Ещё предстоит оценить, восстанавливается ли экосистема.",
+              },
+              {
+                text: "В 2022 году журналисты зафиксировали откачку воды с участка № 4 Малого Талдыколя. Рядом лебеди растили птенцов, там же заметили кудрявого пеликана — вид, занесённый в Красную книгу Казахстана. Исследователи, изучавшие местное биоразнообразие, отмечали, что этот участок был одним из самых глубоких и чистых в системе водно-болотных угодий.",
+              },
+              {
+                photo: {
+                  file: "taldykol-pelican.png",
+                  alt: "Пеликан на Талдыколе",
+                },
+              },
+              {
+                text: "К тому времени местный ландшафт уже менялся.",
+                bold: true,
+              },
+              {
+                text: "По мере расширения Астаны строительство, засыпка грунтом и осушение постепенно меняли озёрную систему Малого Талдыколя. Участки, где прежде стояла вода, преобразовывались, и каждый из них менялся по-своему.",
+              },
+              {
+                wetlandTimeline: {
+                  scaleTitle: "Масштаб изменений",
+                  value: "−54%",
+                  caption:
+                    "Площадь водно-болотных угодий Малого Талдыколя · 1992–2022",
+                  note: "Важно: показатель относится ко всей системе водно-болотных угодий и помогает понять общий масштаб изменений. Для отдельных участков цифры могут отличаться.",
+                  source:
+                    "Источник: исследование Назарбаев Университета, 2024.",
+                  timelineTitle: "Ключевые события и изменения",
+                  period: "2020–2026",
+                  events: [
+                    {
+                      date: "2020",
+                      title: "Откачка воды и засыпка",
+                      text: "На части водно-болотных угодий начали откачивать воду и засыпать участки грунтом.",
+                    },
+                    {
+                      date: "Ноябрь 2021 · Участок № 4",
+                      title: "Засыпка усиливается",
+                      text: "На этом участке засыпка грунтом стала интенсивнее.",
+                    },
+                    {
+                      date: "2022 · Участок № 4",
+                      title: "Зафиксирована откачка воды",
+                      text: "Журналисты зафиксировали откачку воды в то время, когда рядом ещё находились птицы.",
+                    },
+                    {
+                      date: "Лето 2025 · Участок № 8",
+                      title: "Сообщается об отсутствии воды",
+                      text: "По данным группы, проводившей стратегическую экологическую оценку.",
+                    },
+                    {
+                      date: "Февраль 2026",
+                      title:
+                        "Общественное обсуждение и судебное разбирательство",
+                      plan: {
+                        title: "Проект генплана города",
+                        items: [
+                          {
+                            label: "№ 6",
+                            file: "taldykol-section-6.png",
+                            caption: "Не обозначен как водоём",
+                          },
+                          {
+                            label: "№ 8",
+                            file: "taldykol-section-8.png",
+                            caption: "Не обозначен как водоём",
+                          },
+                          {
+                            label: "№ 9",
+                            file: "taldykol-section-9.png",
+                            caption: "Показано озеро меньшей площади",
+                          },
+                        ],
+                      },
+                      court: {
+                        title: "Судебное разбирательство",
+                        text: "Активист рассказал о засыпке участка № 8 и его последующем частичном затоплении.",
+                      },
+                    },
+                  ],
+                  footnote:
+                    "Схемы условны. Контуры и заливка служат для иллюстрации и не передают географические очертания или точные площади.",
+                },
+              },
+              {
+                text: "Что исчезает, когда меняются водно-болотные угодья?",
+                bold: true,
+              },
+              {
+                text: "Мелководья, заросли камыша и илистые берега образуют разные места обитания. Птицы находят здесь корм, отдыхают и гнездятся. Для некоторых видов эти места особенно важны в определённые периоды жизни, например во время перелётов и размножения.",
+              },
+              {
+                text: "Когда воду откачивают, а участки засыпают грунтом, вместе с открытой водой могут исчезнуть и эти места обитания. У птиц, которые раньше жили на одном участке угодий, может остаться меньше подходящих мест для кормления и отдыха.",
+              },
+              {
+                text: "Кудрявый пеликан, которого заметили в 2022 году у участка № 4, — один из видов, встречающихся на Талдыколе. В то же время рядом лебеди растили птенцов. Эти наблюдения показывают, что птицы продолжали пользоваться угодьями, пока те менялись.",
+              },
+              {
+                photo: {
+                  file: "taldykol-truck.png",
+                  alt: "Загрязнение на Талдыколе",
+                },
+              },
+              { text: "Ландшафт продолжал меняться.", bold: true },
+              {
+                text: "История участка № 8 показывает, что изменения шли не по прямой.",
+              },
+              {
+                text: "На судебном заседании в феврале 2026 года представитель природоохранной кампании рассказал, что участок сначала засыпали, а затем его частично затопило: вода снова вышла на поверхность. По словам активиста, после этого засыпка возобновилась. Всё это происходило на фоне споров о будущем и ценности водно-болотных угодий.",
+              },
+              {
+                text: "Изменить ландшафт проще, чем понять, как он устроен.",
+                bold: true,
+              },
+              {
+                text: "Уровень воды, состояние почвы и места обитания, которые от них зависят, связаны между собой. Эти связи не всегда видны сразу. После вмешательства вернуть участок в прежнее состояние может оказаться гораздо сложнее, чем его изменить.",
+              },
+              {
+                photo: {
+                  file: "taldykol-water.png",
+                  alt: "Вода на Талдыколе",
+                },
+              },
+              {
+                text: "Как водно-болотные угодья влияют на то, что происходит за их берегами?",
+                bold: true,
+              },
+              {
+                text: "Водно-болотные угодья участвуют в естественном круговороте воды. Их почвы и растительность способны удерживать воду, замедлять её движение и влиять на то, как она просачивается в грунт или возвращается в атмосферу. В зависимости от местных условий угодья могут временно накапливать избыток воды и тем самым снижать риск подтоплений.",
+              },
+              {
+                text: "В городе эти процессы особенно важны. Когда у дождевой и талой воды остаётся меньше естественных мест, где она может скапливаться и впитываться в грунт, на системы водоотведения и другую инфраструктуру может лечь дополнительная нагрузка.",
+              },
+              {
+                text: "Точная роль озёрной системы Талдыколя в городском круговороте воды пока изучена не до конца. В исследовании 2024 года учёные Назарбаев Университета указали, что нужно подробнее изучить взаимодействие поверхностных и подземных вод в этом районе.",
+              },
+              {
+                text: "В 2021 году гидрогеолог Вячеслав Петухов рассказал Informburo, что озёра связаны с подземными водами под левобережьем Астаны. Он предупредил, что засыпка озёр может способствовать повышению уровня подземных вод и повлиять на подземную инфраструктуру.",
+              },
+              {
+                text: "Почему это важно? Уровень подземных вод влияет на влажность грунта, устойчивость и работу подземных сооружений. Его изменения могут создавать дополнительные сложности для зданий, дорог и подземных инженерных систем.",
+              },
+              {
+                text: "Точные последствия засыпки Талдыколя пока не установлены.",
+                bold: true,
+              },
+              {
+                text: "Предупреждение гидрогеолога и необходимость дальнейших исследований подводят к важному вопросу: насколько хорошо мы понимаем, как устроена природная водная система под городом и что происходит, когда мы начинаем её менять?",
+              },
+            ],
+          },
+          response: {
+            blocks: [
+              {
+                runs: [
+                  {
+                    text: "Чтобы сохранить водно-болотные угодья, мало провести границы на карте.",
+                    italic: true,
+                  },
+                ],
+              },
+              {
+                text: "Экологические активисты, местные жители и исследователи годами выступают за сохранение Малого Талдыколя. Тем временем планы городской застройки продолжают менять эту территорию.",
+              },
+              {
+                text: "Движение SOS Taldykol проводило общественные кампании, собирало подписи под петициями и встречалось с городскими властями. Его позиция ясна: озёра должны остаться частью природного ландшафта города и сохраниться при его дальнейшем развитии.",
+              },
+              {
+                text: "Огласка помогала привлечь внимание к проблеме, но ясные ответы появлялись не всегда.",
+                bold: true,
+              },
+              {
+                text: "В 2026 году экологическая группа SOS Taldykol подала иск к властям Астаны. Она просила суд обязать их установить водоохранные зоны и полосы вокруг участков № 5, 6, 8 и 9. В границах таких зон и полос ограничиваются отдельные виды деятельности и строительства вблизи водоёмов.",
+              },
+              {
+                text: "Представители города утверждали, что меры по защите участков № 5 и 9 следует отложить до утверждения нового генплана. Они также заявили, что на участках № 6 и 8 водоёмов больше нет.",
+              },
+              { text: "Оставалась ли там вода?", bold: true },
+              {
+                text: "Этот вопрос стал особенно актуальным в марте 2026 года.",
+              },
+              {
+                text: "Экоактивист попросил суд осмотреть участок № 6 на месте, указав, что после начала таяния снега там снова появилась вода. Суд отклонил ходатайство. Позже в том же месяце суд отказал SOS Taldykol в требовании установить водоохранные зоны и полосы вокруг всех четырёх участков.",
+              },
+              {
+                photo: {
+                  file: "taldykol-lake.png",
+                  alt: "Озеро на фоне города",
+                },
+              },
+              {
+                text: "Что удалось защитить и какие вопросы остаются открытыми?",
+                bold: true,
+              },
+              {
+                text: "С тех пор появились новые решения. Обновлённый генплан Астаны, утверждённый в августе 2026 года, предусматривает сохранение участков № 5, 7 и 9. Что это означает на практике?",
+              },
+              { text: "Два участка получили официальную защиту.", bold: true },
+              {
+                text: "По данным городского управления по охране окружающей среды, на участках № 5 и 7 установлены водоохранные зоны шириной не менее 300 метров и полосы шириной не менее 35 метров. В этих границах ограничены отдельные виды деятельности и строительства у воды. Восстановление природных процессов требует отдельных мер.",
+              },
+              {
+                text: "Участок № 9 пока защищён не полностью.",
+                bold: true,
+              },
+              {
+                text: "В августе 2026 года участок № 9 включили в новый генплан города как территорию, которую нужно сохранить. В ноябре 2026 года город ещё только предлагал официально установить вокруг него водоохранные границы. Генплан уже предусматривал сохранение участка, а часть правовых мер защиты ещё предстояло ввести.",
+              },
+              {
+                text: "Может ли экопарк защитить водно-болотные угодья?",
+                bold: true,
+              },
+              {
+                photo: {
+                  file: "taldykol-eco-park.png",
+                  alt: "Экопарк на Малом Талдыколе",
+                },
+              },
+              {
+                text: "Пока шло обсуждение правовой защиты, появилась и другая идея: превратить часть Малого Талдыколя в экопарк. Проект обсуждают уже несколько лет, а сроки строительства неоднократно переносились.",
+              },
+              {
+                text: "В мае 2026 года город объявил о планах завершить строительство парка на участке № 5 к 2027 году. Проект предусматривает зоны отдыха, благоустройство озера и развитие прилегающей инфраструктуры. Это может сделать территорию доступнее для жителей. Наряду с дизайном парка важно понять, как работы повлияют на сами водно-болотные угодья.",
+              },
+              {
+                text: "У водно-болотных угодий есть своя природная роль.",
+                bold: true,
+              },
+              {
+                text: "Их ценность определяется тем, какие места обитания они создают и какие природные процессы поддерживают. Поэтому важно, как устроены зоны отдыха рядом с ними.",
+              },
+              {
+                text: "Если дорожки и зоны отдыха расположены слишком близко к берегу, они могут беспокоить птиц в местах кормления и отдыха. Частые прогулки по естественным берегам повреждают растения и уплотняют почву.",
+              },
+              { text: "Что нужно учесть при создании экопарка?", bold: true },
+              {
+                text: "При проектировании парка важно предусмотреть удобный доступ для людей и сохранить условия, от которых зависят растения и животные.",
+              },
+              {
+                text: "Для этого нужны:\n• Тихие участки, где птицы могут кормиться и отдыхать.\n• Естественная растительность вдоль берега.\n• Достаточное расстояние между зонами отдыха и уязвимыми местами обитания диких животных.",
+              },
+              { text: "Наблюдение за состоянием угодий.", bold: true },
+              {
+                text: "На время строительства мониторинг качества воды и донных отложений приостановили. Ожидалось, что его возобновят после завершения работ. Без регулярных измерений будет трудно понять, как строительство повлияло на угодья и улучшается ли их экологическое состояние.",
+              },
+            ],
+          },
+          next: {
+            blocks: [
+              {
+                text: "Будущее Малого Талдыколя зависит от того, останутся ли озёра на карте и что их сохранение будет означать на практике.",
+              },
+              {
+                text: "Официальные водоохранные границы могут помочь сдержать застройку угодий. Общедоступный парк может дать жителям повод чаще бывать здесь и больше ценить эти места. Чтобы сохранить природные процессы, места обитания и дикую природу, потребуется и дальше следить за состоянием угодий.",
+              },
+              {
+                text: "Успех экопарка определит способность водно-болотных угодий сохранять свои природные функции в растущем городе. Привлекательные дорожки и благоустроенные берега сами по себе об этом не скажут.",
+              },
+              {
+                text: "Город может развиваться и одновременно беречь природу. Сохранение таких мест, как Малый Талдыколь, помогает сделать его удобнее для жизни и устойчивее.",
+              },
+              {
+                heading: "ХОТИТЕ ПРИНЯТЬ УЧАСТИЕ?",
+                text: "Сохранение городской природы зависит и от людей, готовых участвовать в этой работе. Если вы хотите поддержать экологические инициативы в Казахстане, познакомьтесь с этими организациями и проектами:",
+                links: [
+                  {
+                    icon: "web",
+                    prefixTitle: "SOS Taldykol",
+                    prefix:
+                      "— местная экологическая организация, которая защищает сохранившиеся озёра Талдыколя. Свяжитесь с организацией, чтобы узнать о текущих волонтёрских возможностях.",
+                    label: "Instagram",
+                    url: "https://www.instagram.com/sos.taldykol/",
+                  },
+                  {
+                    icon: "web",
+                    prefixTitle: "Astana Jastary — экологическое волонтёрство.",
+                    prefix:
+                      "Предлагает возможности участвовать в экологических и других волонтёрских мероприятиях по всей Астане.",
+                    label: "Перейти на официальный сайт.",
+                    url: "https://astanajastary.kz/page/volonterstvo",
+                  },
+                  {
+                    icon: "web",
+                    prefixTitle: "Taza Qazaqstan — уборка на Малом Талдыколе.",
+                    prefix:
+                      "Пример уже проведённой акции по уборке территории Малого Талдыколя. Следите за публикациями на платформе, чтобы узнавать о будущих экологических мероприятиях.",
+                    label: "Читать официальное объявление.",
+                    url: "https://www.gov.kz/memleket/entities/astana/press/news/details/1054813?lang=ru",
+                  },
+                ],
+              },
+              {
+                muted: true,
+                runs: [
+                  {
+                    text: "Возможности волонтёрства на Малом Талдыколе зависят от конкретных мероприятий. Уточняйте даты и условия участия у организаторов или следите за их официальными объявлениями.",
+                    italic: true,
+                  },
+                ],
+              },
+            ],
+          },
+        },
+      },
 
       tengiz: {
         layout: "photo-story",
@@ -2614,6 +3278,25 @@ const locales = {
               },
               {
                 text: "Алакөлді қорғауға ғалымдар мен табиғат қорғаушылардан бөлек, оның болашағына алаңдайтын әр адам үлес қоса алады. Табиғатты қорғау жұмыстарын қолдауға, жергілікті бастамалармен танысуға немесе ерікті ретінде уақыт пен дағдыны жұмсауға болады.",
+              },
+              { heading: "ҚАТЫСҚЫҢЫЗ КЕЛЕ МЕ?" },
+              {
+                links: [
+                  {
+                    icon: "web",
+                    prefix:
+                      "Табиғатты қорғау, ғылыми зерттеу және экологиялық ағарту жұмыстарына қалай қатысуға болатынын білу үшін Алакөл мемлекеттік табиғи қорығына хабарласыңыз.",
+                    label: "https://alakol-gpz.kz/ru/",
+                    url: "https://alakol-gpz.kz/ru/",
+                  },
+                  {
+                    icon: "web",
+                    prefix:
+                      "QazVolunteer платформасынан Қазақстандағы экологиялық бастамаларды тауып, қай жерде ерікті болуға болатынын біле аласыз.",
+                    label: "https://qazvolunteer.kz/ru/organizations",
+                    url: "https://qazvolunteer.kz/ru/organizations",
+                  },
+                ],
               },
             ],
           },
@@ -3042,7 +3725,7 @@ const locales = {
                 text: "Көлдің тепе-теңдігіне ағыстың жоғарғы жағында қабылданған шешімдер әсер етуі мүмкін. Кейде олардың салдары бірнеше жылдан кейін ғана байқалады. Өзгерістер жағалауға жеткенде, олардың алдын алу ертерек түсінуден әлдеқайда қиын болуы мүмкін.",
               },
               {
-                text: "Көлдің тепе-теңдігіне ағыстың жоғарғы жағында қабылданған шешімдер әсер етуі мүмкін. Кейде олардың салдары бірнеше жылдан кейін ғана байқалады. Өзгерістер жағалауға жеткенде, олардың алдын алу ертерек түсінуден әлдеқайда қиын болуы мүмкін.",
+                text: "Балқашты қорғау оған назар аударудан басталады: көлге құятын өзендердің ағысын түсіну, экожүйелерінің қалай өзгеретінін бақылау және судың қалай пайдаланылатынына мән беру маңызды. Балқашты неғұрлым жақсы танысақ, оны сақтауға соғұрлым көп үлес қоса аламыз.",
               },
               { heading: "ҚАТЫСҚЫҢЫЗ КЕЛЕ МЕ?" },
               {
@@ -3299,7 +3982,7 @@ const locales = {
             blocks: [
               {
                 heading: "Бұл қандай жер?",
-                text: "Каспий теңізінің кеңдігі сонша, арғы жағалауы көкжиектен көрінбей, мұхиттай әсер қалдырады. Алайда Каспий дүниежүзілік мұхитпен жалғаспайды. Ауданы Германияның аумағынан үлкен. Оны құрлық жан-жағынан қоршап жатыр, ал жағалауында бес мемлекет орналасқан.",
+                text: "Каспий теңізінің кеңдігі сонша, арғы жағалауы көкжиектен көрінбей, мұхиттай әсер қалдырады. Алайда Каспий дүниежүзілік мұхитпен жалғаспайды. Теңізді жан-жағынан құрлық қоршап жатыр, ал жағалауында бес мемлекет орналасқан.",
               },
               {
                 text: "Каспийдің әр бөлігінің табиғаты әртүрлі. Солтүстігінде суы тайыз, шығанақтар, қалың қамыс пен сулы-батпақты алқаптар көп. Оңтүстікке қарай теңіз тереңдей түседі. Оған алыстан ағып келетін өзендер, соның ішінде Еуропадағы ең ірі өзен Еділ құяды. Каспийдің кеңдігі мен онымен байланысқан алуан түрлі табиғи орталар оның ерекше экожүйесін қалыптастырған.",
@@ -3505,7 +4188,337 @@ const locales = {
           },
         },
       },
-      taldykol: { text: "", photos: [], links: [] },
+      taldykol: {
+        layout: "photo-story",
+        title: "Кіші Талдыкөл",
+        tagline: "«Табиғаттың да мұнда өз мекені бар»",
+        sections: {
+          story: {
+            hero: { file: "taldykol.png", alt: "Кіші Талдыкөл көлі" },
+            type: "Түрі: тайыз көлдер мен сулы-батпақты алқаптардың табиғи жүйесі",
+            blocks: [
+              {
+                heading: "Бұл қандай жер?",
+                text: "Құрылыс крандары мен құрылыс алаңдары қарқынды өсіп келе жатқан Астананың үйреншікті көрінісіне айналды. Ал тұрғын аудандар мен жаңа құрылыстардың арасында жатқан Кіші Талдыкөлдің тайыз суы мен батпақтары мүлде бөлек көрініс ұсынады. Құстар су бетіне жиналып, қамыс арасымен жүзіп, сулы-батпақты алқаптан қорек табады. Маңайдағы көшелерден қарап, бұл жерде қаншама тіршілік барын аңғармай қалу оңай.",
+              },
+              {
+                heading: "Бұл неліктен маңызды?",
+                text: "Сулы-батпақты алқаптар жабайы жануарларға мекен болады, жауынның артық суын ұстап, айналасын салқындатуға көмектеседі. Тұрғындар қала сыртына шықпай-ақ ашық табиғи кеңістікте демала алады. Климаты құрғақ, жазы ыстық болатын Астана үшін мұндай жерлердің маңызы зор. Олар қаланың табиғи инфрақұрылымының бір бөлігі.",
+              },
+            ],
+          },
+          change: {
+            blocks: [
+              {
+                heading: "Жағдайы",
+                text: "Қала құрылысы мен қалпына келтіру жұмыстары жүріп жатыр. Сулы-батпақты алқаптың әр учаскесінің экологиялық жағдайы мен құқықтық қорғалу деңгейі әртүрлі.",
+              },
+              {
+                heading: "Қазіргі ахуал",
+                text: "Экопарк құрылысы мен оған байланысты жұмыстар жалғасып жатыр. Экожүйенің қалпына келуін әлі бағалау қажет.",
+              },
+              {
+                text: "2022 жылы журналистер Кіші Талдыкөлдің № 4 учаскесінен су сорылып жатқанын тіркеді. Маңайда аққулар балапан өсіріп жүрген, сол жерде Қазақстанның Қызыл кітабына енген бұйра бірқазан да байқалған. Өңірдің биоалуантүрлілігін зерттеген мамандар бұл учаскені сулы-батпақты алқаптың ең терең әрі таза бөліктерінің бірі деп сипаттаған.",
+              },
+              {
+                photo: {
+                  file: "taldykol-pelican.png",
+                  alt: "Талдыкөлдегі бірқазан",
+                },
+              },
+              {
+                text: "Ол кезде бұл жердің табиғи келбеті өзгеріп жатқан еді.",
+                bold: true,
+              },
+              {
+                text: "Астана кеңейген сайын құрылыс, жерді топырақпен көму және суды ағызу Кіші Талдыкөлдің көлдер жүйесін біртіндеп өзгертті. Бұрын су жиналатын жерлердің кейпі өзгеріп, әр учаскеде өзгеріс әртүрлі жүрді.",
+              },
+              {
+                wetlandTimeline: {
+                  scaleTitle: "Өзгеріс ауқымы",
+                  value: "−54%",
+                  caption:
+                    "Кіші Талдыкөлдің сулы-батпақты алқабының ауданы · 1992–2022",
+                  note: "Маңызды: бұл көрсеткіш бүкіл сулы-батпақты алқапқа қатысты және өзгерістің жалпы ауқымын көрсетеді. Жекелеген учаскелердегі көрсеткіштер өзгеше болуы мүмкін.",
+                  source: "Дереккөз: Назарбаев Университетінің зерттеуі, 2024.",
+                  timelineTitle: "Негізгі оқиғалар мен өзгерістер",
+                  period: "2020–2026",
+                  events: [
+                    {
+                      date: "2020",
+                      title: "Су сору және топырақ төгу",
+                      text: "Сулы-батпақты алқаптың кей бөліктерінен су сорып, топырақ төге бастады.",
+                    },
+                    {
+                      date: "2021 жылғы қараша · № 4 учаске",
+                      title: "Топырақ төгу күшейді",
+                      text: "Осы учаскеде топырақ төгу жұмыстары қарқын алды.",
+                    },
+                    {
+                      date: "2022 · № 4 учаске",
+                      title: "Су сору жұмыстары тіркелді",
+                      text: "Журналистер маңайда құстар әлі жүрген кезде су сорылып жатқанын тіркеді.",
+                    },
+                    {
+                      date: "2025 жылдың жазы · № 8 учаске",
+                      title: "Су жоқ екені хабарланды",
+                      text: "Стратегиялық экологиялық бағалау жүргізген топтың мәліметі бойынша.",
+                    },
+                    {
+                      date: "2026 жылғы ақпан",
+                      title: "Қоғамдық талқылау және сот талқылауы",
+                      plan: {
+                        title: "Қаланың бас жоспарының жобасы",
+                        items: [
+                          {
+                            label: "№ 6",
+                            file: "taldykol-section-6.png",
+                            caption: "Су айдыны ретінде көрсетілмеген",
+                          },
+                          {
+                            label: "№ 8",
+                            file: "taldykol-section-8.png",
+                            caption: "Су айдыны ретінде көрсетілмеген",
+                          },
+                          {
+                            label: "№ 9",
+                            file: "taldykol-section-9.png",
+                            caption:
+                              "Ауданы кішірейген көл ретінде көрсетілген",
+                          },
+                        ],
+                      },
+                      court: {
+                        title: "Сот талқылауы",
+                        text: "Белсенді № 8 учаскеге топырақ төгілгенін, кейін оның бір бөлігін қайта су басқанын айтты.",
+                      },
+                    },
+                  ],
+                  footnote:
+                    "Сызбалар шартты түрде берілген. Контурлар мен боялған бөліктер нақты географиялық пішінді немесе ауданды көрсетпейді.",
+                },
+              },
+              {
+                text: "Сулы-батпақты алқап өзгергенде не жоғалады?",
+                bold: true,
+              },
+              {
+                text: "Тайыз су, қамыс қопалары мен лайлы жағалар әртүрлі тіршілік ортасын қалыптастырады. Құстар бұл жерлерде қоректенеді, тынығады және ұя салады. Кейбір түрлер үшін мұндай мекендер тіршілігінің белгілі кезеңдерінде, әсіресе қоныс аудару және көбею кезінде маңызды.",
+              },
+              {
+                text: "Суды ағызып, жерге топырақ төккенде, ашық су айдынымен бірге осы мекендер де жоғалуы мүмкін. Бұрын алқаптың бір бөлігін пайдаланған құстарға қоректенуге және тынығуға қолайлы жер азаюы ықтимал.",
+              },
+              {
+                text: "2022 жылы № 4 учаскенің маңынан байқалған бұйра бірқазан — Талдыкөлде кездесетін құстардың бірі. Сол маңда аққулар да балапан өсіріп жүрген. Бұл бақылаулар сулы-батпақты алқап өзгеріп жатқан кезде де құстардың осы жерде тіршілік еткенін көрсетеді.",
+              },
+              {
+                photo: {
+                  file: "taldykol-truck.png",
+                  alt: "Талдыкөлдегі ластану",
+                },
+              },
+              { text: "Бұл жердің келбеті өзгеріп отырды.", bold: true },
+              {
+                text: "№ 8 учаскенің жағдайы өзгерістердің бір бағытта жүрмегенін көрсетеді.",
+              },
+              {
+                text: "2026 жылғы ақпанда өткен сот отырысында табиғатты қорғау науқанының өкілі учаскеге әуелі топырақ төгілгенін, кейін су жер бетіне шығып, оның бір бөлігін қайта басқанын айтты. Белсендінің сөзінше, содан кейін топырақ төгу жұмыстары қайта басталған. Осы кезде сулы-батпақты алқаптардың болашағы мен құндылығы әлі де талқыланып жатқан еді.",
+              },
+              {
+                text: "Жердің келбетін өзгерту оңай, ал ондағы табиғи байланыстарды түсіну күрделірек.",
+                bold: true,
+              },
+              {
+                text: "Су деңгейі, топырақтың жай-күйі және соларға тәуелді тіршілік ортасы өзара байланысты. Бұл байланыстар бірден байқала бермейді. Осы жағдайлар өзгергеннен кейін учаскені бұрынғы қалпына келтіру оны бастапқыда өзгертуден әлдеқайда қиын болуы мүмкін.",
+              },
+              {
+                photo: {
+                  file: "taldykol-water.png",
+                  alt: "Талдыкөлдегі су",
+                },
+              },
+              {
+                text: "Сулы-батпақты алқаптың әсері жағалаумен шектеле ме?",
+                bold: true,
+              },
+              {
+                text: "Сулы-батпақты алқаптар табиғи су айналымына қатысады. Олардың топырағы мен өсімдіктері суды ұстап, ағысын баяулатады әрі судың жерге сіңуіне немесе атмосфераға қайта оралуына ықпал етеді. Жергілікті жағдайға қарай мұндай алқаптар артық суды уақытша жинап, су басу қаупін азайтуға көмектеседі.",
+              },
+              {
+                text: "Бұл үдерістер қала үшін де маңызды. Жауын мен қар суы табиғи түрде жиналып, жерге сіңетін орындар азайса, су бұру жүйелері мен басқа инфрақұрылымға түсетін жүктеме артуы мүмкін.",
+              },
+              {
+                text: "Талдыкөл көлдер жүйесінің қаладағы су айналымына нақты қалай әсер ететіні әлі толық анықталған жоқ. Назарбаев Университеті ғалымдарының 2024 жылғы зерттеуінде бұл аумақта жерүсті және жерасты суларының өзара байланысын тереңірек зерттеу қажеттігі айтылған.",
+              },
+              {
+                text: "2021 жылы гидрогеолог Вячеслав Петухов Informburo басылымына көлдер мен Астананың сол жағалауы астындағы жерасты сулары өзара байланысты екенін айтты. Оның ескертуінше, көлдерге топырақ төгу жерасты суының деңгейін көтеріп, жер астындағы инфрақұрылымға әсер етуі мүмкін.",
+              },
+              {
+                text: "Бұл неліктен маңызды? Жерасты суының деңгейі топырақтың ылғалдылығына, жерасты құрылыстарының орнықтылығы мен жұмысына әсер етеді. Сондықтан оның өзгеруі ғимараттарға, жолдарға және жер астындағы инженерлік жүйелерге қосымша қиындық туғызуы мүмкін.",
+              },
+              {
+                text: "Талдыкөлге топырақ төгудің нақты салдары әлі анықталған жоқ.",
+                bold: true,
+              },
+              {
+                text: "Гидрогеологтің ескертуі мен қосымша зерттеу қажеттігі маңызды сұрақ туғызады: қала астындағы табиғи су жүйесін қаншалықты жақсы білеміз және оны өзгерте бастағанда не болады?",
+              },
+            ],
+          },
+          response: {
+            blocks: [
+              {
+                runs: [
+                  {
+                    text: "Сулы-батпақты алқапты қорғау үшін картада шекара белгілеу жеткіліксіз.",
+                    italic: true,
+                  },
+                ],
+              },
+              {
+                text: "Экобелсенділер, жергілікті тұрғындар мен зерттеушілер Кіші Талдыкөлді сақтап қалуды жылдар бойы талап етіп келеді. Осы уақыт ішінде қала құрылысының жоспарлары аумақтың келбетін өзгерте берді.",
+              },
+              {
+                text: "SOS Taldykol қозғалысы қоғамдық науқандар ұйымдастырып, петицияларға қол жинап, қала билігімен кездесулер өткізді. Қозғалыстың ұстанымы айқын: қала дамыған сайын көлдер қаланың табиғи ландшафтының бір бөлігі болып қалуы керек.",
+              },
+              {
+                text: "Мәселе көпшіліктің назарына іліккенімен, нақты жауаптар бірден табыла қойған жоқ.",
+                bold: true,
+              },
+              {
+                text: "2026 жылы SOS Taldykol экологиялық тобы Астана билігіне қарсы сотқа талап арыз берді. Топ соттан қала билігін № 5, 6, 8 және 9 учаскелерінің айналасында су қорғау аймақтары мен белдеулерін белгілеуге міндеттеуді сұрады. Мұндай аумақтарда су айдындарына жақын жерде кейбір қызмет түрлері мен құрылыс жұмыстарына шектеу қойылады.",
+              },
+              {
+                text: "Қала өкілдері № 5 және № 9 учаскелерін қорғау шараларын жаңа бас жоспар бекітілгенге дейін кейінге қалдыру керек деп мәлімдеді. Сондай-ақ олар № 6 және № 8 учаскелерінде су айдындары қалмағанын айтты.",
+              },
+              { text: "Ол жерде су әлі бар ма еді?", bold: true },
+              {
+                text: "Бұл сұрақ 2026 жылғы наурызда ерекше өзекті болды.",
+              },
+              {
+                text: "Экобелсенді қар ери бастағаннан кейін № 6 учаскеде су қайта пайда болғанын айтып, соттан сол жерді барып көруді сұрады. Сот өтінішті қабылдамады. Сол айда сот SOS Taldykol қозғалысының төрт учаскенің айналасында су қорғау аймақтары мен белдеулерін белгілеу туралы талабын да қанағаттандырмады.",
+              },
+              {
+                photo: {
+                  file: "taldykol-lake.png",
+                  alt: "Қала көрінісінің аясындағы көл",
+                },
+              },
+              {
+                text: "Қай учаскелер қорғалды және қандай мәселелер әлі шешілмеді?",
+                bold: true,
+              },
+              {
+                text: "Содан бері жаңа шешімдер қабылданды. 2026 жылғы тамызда бекітілген Астананың жаңартылған бас жоспарында № 5, 7 және 9 учаскелерін сақтау көзделген. Бұл іс жүзінде нені білдіреді?",
+              },
+              { text: "Екі учаске ресми қорғауға алынды.", bold: true },
+              {
+                text: "Қаланың қоршаған ортаны қорғау басқармасының мәліметінше, № 5 және № 7 учаскелерінде ені кемінде 300 метр су қорғау аймақтары және ені кемінде 35 метр су қорғау белдеулері белгіленген. Осы шекаралар су маңындағы кейбір қызмет түрлері мен құрылысқа шектеу қояды. Табиғи үдерістерді қалпына келтіру үшін бөлек шаралар қажет.",
+              },
+              {
+                text: "№ 9 учаскенің қорғалуы әлі толық қамтамасыз етілмеген.",
+                bold: true,
+              },
+              {
+                text: "2026 жылғы тамызда қаланың жаңа бас жоспарына № 9 учаске сақталуға тиіс аумақтардың бірі ретінде енгізілді. Ал 2026 жылғы қарашада қала оның айналасындағы су қорғау шекараларын ресми түрде бекітуді әлі ұсынып жатқан еді. Бас жоспарда учаскені сақтау көзделгенімен, кейбір құқықтық қорғау шаралары әлі күшіне енбеген.",
+              },
+              {
+                text: "Экопарк сулы-батпақты алқапты қорғай ала ма?",
+                bold: true,
+              },
+              {
+                photo: {
+                  file: "taldykol-eco-park.png",
+                  alt: "Кіші Талдыкөлдегі экопарк",
+                },
+              },
+              {
+                text: "Құқықтық қорғау шаралары талқыланып жатқанда, Кіші Талдыкөлдің бір бөлігінде экопарк ашу идеясы да қалыптаса бастады. Жоба бірнеше жылдан бері талқыланып келеді, құрылыс мерзімі бірнеше рет кейінге шегерілді.",
+              },
+              {
+                text: "2026 жылғы мамырда қала № 5 учаскедегі парк құрылысын 2027 жылға қарай аяқтау жоспарын жариялады. Жобада демалыс аймақтарын ашу, көлді абаттандыру және оның инфрақұрылымын жақсарту қарастырылған. Бұл жерге тұрғындардың келуі оңайлауы мүмкін. Парктің дизайнымен қатар, құрылыс сулы-батпақты алқаптың өзіне қалай әсер ететінін де ескеру маңызды.",
+              },
+              {
+                text: "Сулы-батпақты алқаптардың өзіндік табиғи қызметі бар.",
+                bold: true,
+              },
+              {
+                text: "Олардың құндылығы жануарлар мен өсімдіктерге мекен болуында және табиғи үдерістерді қолдауында. Сондықтан демалыс аймақтарын қалай жобалайтынымыз маңызды.",
+              },
+              {
+                text: "Соқпақтар мен демалыс аймақтары су жиегіне тым жақын салынса, қоректеніп, тынығып жүрген құстардың мазасын алуы мүмкін. Табиғи жағалаумен жиі жүру өсімдіктерді зақымдап, топырақты тығыздайды.",
+              },
+              { text: "Экопарк жобасында нені ескеру керек?", bold: true },
+              {
+                text: "Паркті жобалағанда адамдардың келіп демалуына жағдай жасаумен бірге, өсімдіктер мен жануарларға қажетті табиғи ортаны сақтау керек.",
+              },
+              {
+                text: "Ол үшін мыналар қажет:\n• Құстар тыныш қоректеніп, демала алатын жерлер.\n• Жағалаудағы табиғи өсімдіктер.\n• Келушілерге арналған аймақтар мен жабайы жануарлардың осал мекендерінің арасындағы жеткілікті қашықтық.",
+              },
+              { text: "Сулы-батпақты алқаптың жағдайын бақылау.", bold: true },
+              {
+                text: "Құрылыс кезінде су сапасы мен түпкі шөгінділерді бақылау уақытша тоқтатылды. Оны жұмыстар аяқталған соң қайта бастау көзделген еді. Тұрақты өлшеулерсіз құрылыстың алқапқа қалай әсер еткенін және экологиялық жағдайдың жақсарып жатқанын анықтау қиын болады.",
+              },
+            ],
+          },
+          next: {
+            blocks: [
+              {
+                text: "Кіші Талдыкөлдің болашағы көлдердің картада қалуына және оларды сақтау іс жүзінде қалай жүзеге асатынына байланысты.",
+              },
+              {
+                text: "Ресми су қорғау шекаралары құрылыстың сулы-батпақты алқапқа жайылуына тосқауыл бола алады. Баршаға ашық парк тұрғындардың бұл жерге жиі келіп, оны бағалай түсуіне ықпал етуі мүмкін. Ал табиғи үдерістерді, тіршілік ортасы мен жабайы табиғатты сақтау үшін алқаптың жай-күйін әрі қарай да бақылау қажет.",
+              },
+              {
+                text: "Экопарктің нәтижесін оның өсіп келе жатқан қала ішінде сулы-батпақты алқаптың табиғи қызметін қаншалықты сақтай алғанына қарап бағалауға болады. Әдемі соқпақтар мен абаттандырылған жағалау бұл сұраққа өздігінен жауап бермейді.",
+              },
+              {
+                text: "Қала дамып, табиғатын қатар сақтай алады. Кіші Талдыкөл сияқты жерлерді қорғау қаланы өмір сүруге қолайлы әрі орнықты ете түседі.",
+              },
+              {
+                heading: "ҚАТЫСҚЫҢЫЗ КЕЛЕ МЕ?",
+                text: "Қала табиғатын сақтау оған атсалысуға дайын адамдарға да байланысты. Қазақстандағы экологиялық бастамаларға үлес қосқыңыз келсе, мына ұйымдар мен жобалармен танысыңыз:",
+                links: [
+                  {
+                    icon: "web",
+                    prefixTitle: "SOS Taldykol",
+                    prefix:
+                      "— Талдыкөлдің сақталып қалған көлдерін қорғаумен айналысатын жергілікті экологиялық ұйым. Қазір қандай еріктілік мүмкіндіктері барын білу үшін ұйымға хабарласыңыз.",
+                    label: "Instagram",
+                    url: "https://www.instagram.com/sos.taldykol/",
+                  },
+                  {
+                    icon: "web",
+                    prefixTitle: "Astana Jastary — экологиялық еріктілік.",
+                    prefix:
+                      "Астанадағы экологиялық және басқа да еріктілік іс-шараларына қатысуға мүмкіндік береді.",
+                    label: "Ресми сайтқа өту.",
+                    url: "https://astanajastary.kz/page/volonterstvo",
+                  },
+                  {
+                    icon: "web",
+                    prefixTitle:
+                      "Taza Qazaqstan — Кіші Талдыкөлді тазалау акциясы.",
+                    prefix:
+                      "Бұл — Кіші Талдыкөлде бұған дейін өткен тазалық шарасының мысалы. Алдағы экологиялық іс-шаралар туралы білу үшін платформаның жаңалықтарын қадағалаңыз.",
+                    label: "Ресми хабарландыруды оқу.",
+                    url: "https://www.gov.kz/memleket/entities/astana/press/news/details/1054813?lang=ru",
+                  },
+                ],
+              },
+              {
+                muted: true,
+                runs: [
+                  {
+                    text: "Кіші Талдыкөлдегі еріктілік мүмкіндіктері нақты іс-шараларға байланысты. Өтетін күндер мен қатысу шарттарын ұйымдастырушылардан сұраңыз немесе олардың ресми хабарландыруларын қадағалаңыз.",
+                    italic: true,
+                  },
+                ],
+              },
+            ],
+          },
+        },
+      },
       tengiz: {
         layout: "photo-story",
         title: "Теңіз көлі",

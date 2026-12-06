@@ -1454,3 +1454,180 @@ body,
   min-height: 0;
   overflow-y: auto;
 }
+
+.info[data-kind="about"] #info-text p:first-child {
+  color: #3084b7;
+}
+
+/* How it works — сделать голубые слова чуть тоньше */
+.info[data-kind="guide"] #info-text strong {
+  font-weight: 600;
+}
+
+.lake-details .wetland-timeline {
+  --wetland-blue: #3084b7;
+  --wetland-gray: #757575;
+}
+
+.lake-details .wetland-timeline .wetland-heading,
+.wetland-timeline .wetland-event-title {
+  margin: 0;
+  color: inherit;
+  font-size: 1.2em;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.wetland-heading,
+.wetland-subtitle {
+  text-transform: uppercase;
+}
+
+.lake-details .wetland-timeline .wetland-value {
+  margin: 0.1em 0;
+  color: var(--wetland-blue);
+  font-size: 2.35em;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.wetland-caption,
+.wetland-source,
+.wetland-event-text,
+.wetland-footnote {
+  color: var(--wetland-gray);
+}
+
+.wetland-note,
+.wetland-period,
+.wetland-date,
+.wetland-subtitle {
+  color: var(--wetland-blue);
+}
+
+.lake-details .wetland-timeline .wetland-note {
+  margin-top: 0.9em;
+}
+
+.wetland-note,
+.wetland-source,
+.wetland-footnote {
+  font-style: italic;
+}
+
+.lake-details .wetland-timeline .wetland-events-title {
+  margin-top: 0.9em;
+}
+
+.lake-details .wetland-timeline .wetland-events {
+  margin: 0.7em 0 0 0.35em;
+  padding: 1.1em 0 0 0.8em;
+  border-inline-start: 1px solid currentColor;
+  list-style: none;
+}
+
+.wetland-events .wetland-event {
+  position: relative;
+}
+
+.lake-details .wetland-events .wetland-event + .wetland-event {
+  margin-top: 2.5em;
+}
+
+.wetland-events .wetland-event::before {
+  content: "";
+  position: absolute;
+  inset-block-start: 0.22em;
+  inset-inline-start: calc(-0.8em - 0.32em - 0.5px);
+  width: 0.64em;
+  height: 0.64em;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.wetland-date {
+  font-size: 0.9em;
+  font-weight: 600;
+}
+
+.lake-details .wetland-timeline .wetland-event-text,
+.lake-details .wetland-timeline .wetland-court-text {
+  margin-top: 0.2em;
+}
+
+.wetland-timeline .wetland-subtitle {
+  margin: 1em 0 0.35em;
+  font-size: 1em;
+  font-weight: 400;
+}
+
+.wetland-timeline .wetland-plan {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.6em;
+}
+
+.lake-details .wetland-timeline .wetland-diagram {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  margin: 0;
+  row-gap: 0.4em;
+  text-align: center;
+}
+
+.lake-details .wetland-timeline .wetland-diagram-caption {
+  display: contents;
+  color: inherit;
+  font-size: 0.8em;
+}
+
+.wetland-diagram-label {
+  grid-row: 1;
+  font-weight: 600;
+}
+
+.lake-details .wetland-timeline .wetland-diagram img {
+  grid-row: 2;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+.wetland-diagram-description {
+  grid-row: 3;
+}
+
+.lake-details .wetland-timeline .wetland-footnote {
+  margin: 0.9em 0 0 0.35em;
+  font-size: 0.85em;
+}
+
+.lake-details .chapter-links:has(.chapter-link-with-title) {
+  margin-top: 0.9em;
+}
+
+.lake-details .chapter-links .chapter-link-with-title {
+  position: relative;
+  padding-inline-start: 1.1em;
+  margin-top: 0.15em;
+}
+
+.lake-details .chapter-link-with-title .chapter-link-icon {
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.2em;
+  width: 0.75em;
+  height: 0.75em;
+  margin: 0;
+}
+
+.lake-details .chapter-link-with-title a {
+  text-decoration: underline;
+}
+
+.lake-details .chapter-block .chapter-muted {
+  color: #757575;
+}
