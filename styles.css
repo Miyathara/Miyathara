@@ -1631,3 +1631,109 @@ body,
 .lake-details .chapter-block .chapter-muted {
   color: #757575;
 }
+
+@media (max-width: 700px) {
+  /* Логотип и меню по центру */
+  .hero .header {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .hero .header nav[data-label="siteInfo"] {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* Заголовок и кнопка по центру первого экрана */
+  .hero .hero-content {
+    top: 50%;
+    inset-inline: 0;
+    transform: translateY(-50%);
+    text-align: center;
+  }
+
+  /* Панель выезжает из нижнего края карты */
+  .map-layout .panel {
+    inset: auto 0 0;
+    width: 100%;
+    height: min(60%, 460px);
+    z-index: 2;
+  }
+
+  .map-layout .panel.collapsed {
+    transform: translateY(100%);
+  }
+
+  .map-layout .panel-inner {
+    border-radius: 24px 24px 0 0;
+    overscroll-behavior: contain;
+    padding-bottom: max(24px, env(safe-area-inset-bottom));
+  }
+
+  .map-layout .panel .search-box,
+  .map-layout .panel .lake-list {
+    max-width: none;
+  }
+
+  /* Кнопка остаётся видимой над краем панели */
+  .map-layout .panel-toggle {
+    top: auto;
+    right: auto;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 64px;
+    height: 44px;
+    border-radius: 14px 14px 0 0;
+  }
+
+  .map-layout .panel-toggle img:last-child {
+    display: none;
+  }
+
+  .map-layout .panel-toggle img:first-child {
+    transform: rotate(180deg);
+  }
+
+  .map-layout .panel.collapsed .panel-toggle img:first-child {
+    transform: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .info[data-kind] {
+    position: fixed;
+    inset: var(--info-top, 96px) 0 auto;
+    margin: 0 auto;
+    padding-top: 8px;
+    max-height: none;
+  }
+
+  .info[data-kind] .info-card {
+    display: flex;
+    flex-direction: column;
+    max-height: calc(100dvh - var(--info-top, 96px) - 20px);
+  }
+
+  .info[data-kind] .info-card::before {
+    inset: auto auto 100% var(--info-arrow-x, 50%);
+    width: 0;
+    height: 0;
+    transform: translateX(-50%);
+    border: 0;
+    border-inline: 8px solid transparent;
+    border-bottom: 8px solid white;
+  }
+
+  .info h2 {
+    flex-shrink: 0;
+  }
+
+  .info #info-text {
+    min-height: 0;
+    max-height: none;
+    overflow-y: auto;
+  }
+}

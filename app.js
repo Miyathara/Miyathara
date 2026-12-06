@@ -131,7 +131,6 @@ function setLanguage(nextLanguage) {
     lake.regionLabel.textContent = `${region}, ${copy.country}`;
   }
   if (selected) {
-    search.value = copy.lakes[selected.id][0];
     renderLake(selected, false);
   }
   filterLakes();
@@ -179,7 +178,7 @@ function centerSelected(duration) {
   const availableWidth =
     viewport.clientWidth - (openPanel ? panel.offsetWidth : 0);
   const z = Math.max(1.15, baseCamera().z * 2.72);
-  const pointX = availableWidth * 0.54;
+  const pointX = availableWidth * (compact.matches ? 0.5 : 0.54);
   const photoStory = copy.lakeDetails[selected.id]?.layout === "photo-story";
   const pointY =
     viewport.clientHeight *
@@ -217,7 +216,7 @@ function selectLake(lake, trigger) {
   lake.marker.classList.add("selected");
   lake.item.firstElementChild.setAttribute("aria-pressed", "true");
   lake.marker.setAttribute("aria-pressed", "true");
-  search.value = copy.lakes[lake.id][0];
+
   filterLakes();
   if (compact.matches) setPanel(false);
   viewport.classList.add("focused-map");
@@ -894,8 +893,29 @@ for (const trigger of document.querySelectorAll("[data-info]")) {
       body.append(line);
     }
     infoDialog.showModal();
+    positionMobileInfo();
   });
 }
+
+function positionMobileInfo() {
+  if (!compact.matches || !infoDialog.open) return;
+
+  const trigger = document.querySelector(
+    `[data-info="${infoDialog.dataset.kind}"]`,
+  );
+  if (!trigger) return;
+
+  const button = trigger.getBoundingClientRect();
+  const dialog = infoDialog.getBoundingClientRect();
+
+  infoDialog.style.setProperty("--info-top", `${button.bottom + 2}px`);
+  infoDialog.style.setProperty(
+    "--info-arrow-x",
+    `${button.left + button.width / 2 - dialog.left}px`,
+  );
+}
+
+window.addEventListener("resize", positionMobileInfo);
 
 function closeInfo() {
   if (!infoDialog.open || infoDialog.classList.contains("leaving")) return;
