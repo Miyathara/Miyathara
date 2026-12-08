@@ -830,33 +830,81 @@ function zoomBy(factor) {
 zoomIn.addEventListener("click", () => zoomBy(1.45));
 zoomOut.addEventListener("click", () => zoomBy(1 / 1.45));
 
-viewport.addEventListener("pointerdown", (event) => {
-  if (event.button !== 0 || event.target.closest("button, article") || selected)
-    return;
-  drag = {
-    x: event.clientX - camera.x,
-    y: event.clientY - camera.y,
-    pointer: event.pointerId,
+const mapPointers = new Map();
+let mapGesture = null;
+
+function mapGesturePosition() {
+  const [first, second = first] = mapPointers.values();
+  const bounds = viewport.getBoundingClientRect();
+
+  return {
+    x: (first.x + second.x) / 2 - bounds.left,
+    y: (first.y + second.y) / 2 - bounds.top,
+    distance: Math.hypot(second.x - first.x, second.y - first.y),
   };
+}
+
+function startMapGesture() {
+  mapGesture = mapPointers.size
+    ? { ...mapGesturePosition(), camera: { ...camera } }
+    : null;
+}
+
+viewport.addEventListener("pointerdown", (event) => {
+  if (
+    event.button !== 0 ||
+    selected ||
+    event.target.closest("button, article")
+  ) {
+    return;
+  }
+  if (
+    mapPointers.size >= 2 ||
+    (mapPointers.size && event.pointerType !== "touch")
+  ) {
+    return;
+  }
+
+  mapPointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
   viewport.setPointerCapture(event.pointerId);
   viewport.classList.add("dragging");
+  startMapGesture();
 });
+
 viewport.addEventListener("pointermove", (event) => {
-  if (event.pointerId !== drag?.pointer) return;
-  camera.x = Math.max(
-    viewport.clientWidth - 6259 * camera.z,
-    Math.min(0, event.clientX - drag.x),
-  );
-  camera.y = Math.max(
-    viewport.clientHeight - 4121 * camera.z,
-    Math.min(0, event.clientY - drag.y),
-  );
+  if (!mapGesture || !mapPointers.has(event.pointerId) || selected) return;
+
+  mapPointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+
+  const current = mapGesturePosition();
+  const start = mapGesture.camera;
+  const scale = mapGesture.distance
+    ? current.distance / mapGesture.distance
+    : 1;
+  const z = Math.max(baseCamera().z, Math.min(maxScale, start.z * scale));
+  const ratio = z / start.z;
+  const x = current.x - (mapGesture.x - start.x) * ratio;
+  const y = current.y - (mapGesture.y - start.y) * ratio;
+
+  camera = {
+    x: Math.max(viewport.clientWidth - 6259 * z, Math.min(0, x)),
+    y: Math.max(viewport.clientHeight - 4121 * z, Math.min(0, y)),
+    z,
+  };
+
   applyCamera(0);
 });
-viewport.addEventListener("lostpointercapture", () => {
-  drag = null;
-  viewport.classList.remove("dragging");
-});
+
+function endMapPointer(event) {
+  if (!mapPointers.delete(event.pointerId)) return;
+
+  startMapGesture();
+  if (!mapPointers.size) viewport.classList.remove("dragging");
+}
+
+viewport.addEventListener("pointerup", endMapPointer);
+viewport.addEventListener("pointercancel", endMapPointer);
+viewport.addEventListener("lostpointercapture", endMapPointer);
 
 function updateLayout() {
   if (selected) {
