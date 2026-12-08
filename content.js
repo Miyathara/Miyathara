@@ -682,9 +682,7 @@ const locales = {
         tagline: "“Where the Steppe Changes Character”",
         sections: {
           story: {
-            hero: {
-              file: "burabay.png",
-            },
+            hero: { file: "burabay.png", alt: "Burabay" },
             type: "Type: losed (endorheic/drainless-type basin) lake with minor surface inflows (Sary Bulak river, Imanaevskii stream) and an outflow (Kurkureuk river).",
             blocks: [
               {
@@ -2259,6 +2257,7 @@ const locales = {
         tagline: "«Там, где степь меняет свой характер»",
         sections: {
           story: {
+            hero: { file: "burabay.png", alt: "Burabay" },
             type: "Тип: озеро в замкнутой котловине. В него впадают небольшие водотоки — река Сарыбулак и ручей Иманайский, а вытекает река Куркуреук.",
             blocks: [
               {
@@ -3810,6 +3809,7 @@ const locales = {
         tagline: "«Дала келбеті өзгеретін жер»",
         sections: {
           story: {
+            hero: { file: "burabay.png", alt: "Burabay" },
             type: "Түрі: тұйық ойыстағы көл. Оған шағын су ағындары — Сарыбұлақ өзені мен Иманай бұлағы құяды, ал көлден Күркіреуік өзені ағып шығады.",
             blocks: [
               {
