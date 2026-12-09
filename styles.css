@@ -1736,4 +1736,26 @@ body,
     max-height: none;
     overflow-y: auto;
   }
+
+  .map-layout .panel {
+    --panel-preview: 132px;
+  }
+
+  /* Пока карточка закрыта, оставляем верх панели на виду */
+  .map-layout:not(:has(#lake-card:not([hidden]))) .panel.collapsed {
+    transform: translateY(calc(100% - var(--panel-preview)));
+  }
+
+  /* Нажатие на видимую часть тоже разворачивает панель */
+  .map-layout:not(:has(#lake-card:not([hidden])))
+    .panel.collapsed
+    .panel-toggle::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    width: 100vw;
+    height: var(--panel-preview);
+    transform: translateX(-50%);
+  }
 }
