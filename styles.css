@@ -327,6 +327,14 @@ a {
 .marker.selected img {
   filter: brightness(0.35);
 }
+.marker:hover img {
+  filter: brightness(0.9);
+}
+
+.marker:focus-visible img,
+.marker.selected img {
+  filter: brightness(0.35);
+}
 .marker.selected {
   z-index: 1;
 }
@@ -1758,4 +1766,14 @@ body,
     height: var(--panel-preview);
     transform: translateX(-50%);
   }
+}
+
+.marker img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.7);
+  border-radius: 50%;
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
 }
